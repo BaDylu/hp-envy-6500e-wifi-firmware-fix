@@ -9,5 +9,3 @@ Real-world case, documented 1–2 December 2026. A printer that detected zero Wi
 - [Italiano — guida completa con schermate](it.md)
 
 Each guide contains ten original anonymised illustrations with captions. For subsequent computers, the guide also explains manual network printer/driver setup if the HP app reports missing drivers.
-
-**Publication note:** The full text is available. The ten anonymised illustrations are pending upload.
