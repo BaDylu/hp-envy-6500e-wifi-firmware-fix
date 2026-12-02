@@ -1,3 +1,11 @@
+---
+layout: default
+lang: it
+article: true
+title: "HP ENVY 6520e / 6500e: problemi Wi-Fi risolti con firmware USB e driver Windows 11"
+description: "La mia HP ENVY 6520e non rilevava reti Wi-Fi. Ho ripristinato stampa e scansione con il driver HP Smart Universal Printing (USB Group 3) e aggiornamento firmware via USB."
+permalink: /it.html
+---
 # HP ENVY 6520e / 6500e: problemi Wi-Fi risolti con firmware USB e driver Windows 11
 
 [English](en.md) · [Polski](pl.md) · [Italiano](it.md)
@@ -13,11 +21,11 @@ In breve: cavo USB → driver HP → aggiornamento firmware → Wi-Fi → aggiun
 
 Ho stampato il rapporto del test Wi-Fi. La stampante rilevava 0 reti, anche se l’autotest Wi-Fi dava esito positivo. Scollegare l’alimentazione per circa un minuto ripristinava la connessione solo per poco. Il ripristino delle impostazioni e l’app HP non sono serviti.
 
-![Figure 1: HP ENVY 6500e troubleshooting](images/figure-01.png)
+![Errore di configurazione nell’app HP sul telefono.](images/figure-01.png)
 
 *1. Errore di configurazione nell’app HP sul telefono.*
 
-![Figure 2: HP ENVY 6500e troubleshooting](images/figure-02.png)
+![Rapporto prima della soluzione: 0 reti Wi-Fi rilevate.](images/figure-02.png)
 
 *2. Rapporto prima della soluzione: 0 reti Wi-Fi rilevate.*
 
@@ -25,7 +33,7 @@ Non sapevo ancora se la causa fosse l’hardware, il firmware o la compatibilit�
 
 PASSAGGIO 2 / 6
 
-## Ho collegato l’USB e scaricato i file
+## 2. Ho collegato l’USB e scaricato i file
 
 Mi servivano un PC con Windows 11 (x64), un normale cavo USB A–B per stampanti e l’accesso al sito ufficiale HP. Nella mia confezione non c’era il cavo USB.
 
@@ -35,7 +43,7 @@ Mi servivano un PC con Windows 11 (x64), un normale cavo USB A–B per stampanti
 
 [Pagina ufficiale dei driver HP ENVY 6500e](https://support.hp.com/it-it/drivers/hp-envy-6500e-all-in-one-printer-series/2101795617)
 
-![Figure 3: HP ENVY 6500e troubleshooting](images/figure-03.png)
+![Download HP: pacchetto offline e firmware (2/12/2026).](images/figure-03.png)
 
 *3. Download HP: pacchetto offline e firmware (2/12/2026).*
 
@@ -51,7 +59,7 @@ Installare il pacchetto HP non è bastato. Windows utilizzava ancora Microsoft I
 
 PASSAGGIO 3 / 6  •  DECISIVO
 
-## Ho cambiato manualmente il driver
+## 3. Ho cambiato manualmente il driver
 
 Non ho dovuto rimuovere la stampante né usare PowerShell. Ho cambiato il driver direttamente nelle proprietà della stampante.
 
@@ -59,13 +67,13 @@ Non ho dovuto rimuovere la stampante né usare PowerShell. Ho cambiato il driver
 
 2.  Nella scheda Avanzate ho aperto l’elenco Driver e selezionato HP Smart Universal Printing (USB Group 3). Ho premuto Applica e OK.
 
-![Figure 4: HP ENVY 6500e troubleshooting](images/figure-04.png)
+![Elenco driver: ho scelto quello HP per USB, non quello della vecchia ENVY 6000.](images/figure-04.png)
 
 *4. Elenco driver: ho scelto quello HP per USB, non quello della vecchia ENVY 6000.*
 
 3.  Ho stampato una pagina di prova. Confermava il driver HP, la versione 4.1.1.2878 e il funzionamento sulla porta USB001.
 
-![Figure 5: HP ENVY 6500e troubleshooting](images/figure-05.png)
+![Dettaglio della pagina di prova dopo il cambio manuale del driver.](images/figure-05.png)
 
 *5. Dettaglio della pagina di prova dopo il cambio manuale del driver.*
 
@@ -73,11 +81,11 @@ Se il driver corretto non è nell’elenco, installo prima il pacchetto HP per i
 
 PASSAGGIO 4 / 6
 
-## Ho aggiornato il firmware via USB
+## 4. Ho aggiornato il firmware via USB
 
 1.  Ho chiuso l’app HP e avviato l’utility scaricata come amministratore. Dopo il cambio del driver ha finalmente rilevato la stampante su USB001.
 
-![Figure 6: HP ENVY 6500e troubleshooting](images/figure-06.png)
+![L’utility ha riconosciuto il modello e letto la vecchia versione del firmware.](images/figure-06.png)
 
 *6. L’utility ha riconosciuto il modello e letto la vecchia versione del firmware.*
 
@@ -85,7 +93,7 @@ PASSAGGIO 4 / 6
 
 3.  Ho premuto Aggiorna. Non ho scollegato l’alimentazione o l’USB, non ho chiuso l’utility e ho evitato la sospensione del PC.
 
-![Figure 7: HP ENVY 6500e troubleshooting](images/figure-07.png)
+![Messaggio HP di aggiornamento completato con successo.](images/figure-07.png)
 
 *7. Messaggio HP di aggiornamento completato con successo.*
 
@@ -95,11 +103,11 @@ Prima: 6.22.4.100-202512022241. Dopo: 6.22.5.30-202608211129. Scelgo il pacchett
 
 PASSAGGIO 5 / 6
 
-## Ho verificato il Wi-Fi dopo l’aggiornamento
+## 5. Ho verificato il Wi-Fi dopo l’aggiornamento
 
 Dopo il riavvio la stampante si è riconnessa alla rete 5 GHz-2 memorizzata. Non ho modificato le impostazioni ASUS né sono passato a 2,4 GHz.
 
-![Figure 8: HP ENVY 6500e troubleshooting](images/figure-08.png)
+![Rapporto dopo l’aggiornamento: nuovo firmware, connessione e 35 reti rilevate.](images/figure-08.png)
 
 *8. Rapporto dopo l’aggiornamento: nuovo firmware, connessione e 35 reti rilevate.*
 
@@ -113,7 +121,7 @@ Dopo il riavvio la stampante si è riconnessa alla rete 5 GHz-2 memorizzata. Non
 
 - Ho aggiunto la stampante nell’app HP sul mio Samsung e stampato un rapporto.
 
-![Figure 9: HP ENVY 6500e troubleshooting](images/figure-09.png)
+![App HP dopo la soluzione: “Diagnosi completata. Nessun problema rilevato”.](images/figure-09.png)
 
 *9. App HP dopo la soluzione: “Diagnosi completata. Nessun problema rilevato”.*
 
@@ -121,7 +129,7 @@ Nota: il rapporto indicava ancora un controllo automatico degli aggiornamenti fi
 
 PASSAGGIO 6 / 6  •  IMPORTANTE PER OGNI PC
 
-## Ho aggiunto la stampante sugli altri dispositivi
+## 6. Ho aggiunto la stampante sugli altri dispositivi
 
 Un’altra sorpresa: anche con la stampante già in rete, sugli altri PC l’app HP segnalava la mancanza dei driver. Ho dovuto aggiungerli manualmente. Il funzionamento su un PC non installa i driver sugli altri.
 
@@ -137,7 +145,7 @@ Un’altra sorpresa: anche con la stampante già in rete, sugli altri PC l’app
 
 5.  Stampo una pagina di prova e verifico la scansione nell’app HP. Posso rimuovere la vecchia voce USB solo dopo aver verificato il funzionamento in rete.
 
-![Figure 10: HP ENVY 6500e troubleshooting](images/figure-10.png)
+![Windows 11: dove aggiungere un dispositivo. Schermata del PC usato per la riparazione, non di un altro PC.](images/figure-10.png)
 
 *10. Windows 11: dove aggiungere un dispositivo. Schermata del PC usato per la riparazione, non di un altro PC.*
 

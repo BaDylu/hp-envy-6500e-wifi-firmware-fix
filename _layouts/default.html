@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' | escape }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.article %}
+<link rel="alternate" hreflang="en" href="{{ '/en.html' | absolute_url }}">
+<link rel="alternate" hreflang="pl" href="{{ '/pl.html' | absolute_url }}">
+<link rel="alternate" hreflang="it" href="{{ '/it.html' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/en.html' | absolute_url }}">
+{% endif %}
+<meta property="og:type" content="{% if page.article %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/images/figure-07.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if page.article %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TechArticle","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":{{ page.lang | jsonify }},"datePublished":"2026-12-02","dateModified":"2026-12-02","author":{"@type":"Person","name":"BaDylu","url":"https://github.com/BaDylu"},"mainEntityOfPage":{{ page.url | absolute_url | jsonify }},"image":{{ '/images/figure-07.png' | absolute_url | jsonify }},"about":{"@type":"Thing","name":"HP ENVY 6520e / 6500e series Wi-Fi troubleshooting"}}
+</script>
+{% endif %}
+<style>
+:root{color-scheme:light;--text:#202630;--muted:#52606d;--line:#dce1e7;--link:#0759a3;--bg:#f4f6f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+header,footer{max-width:900px;margin:auto;padding:16px 24px;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;align-items:center}
+nav a[aria-current="page"]{font-weight:bold;text-decoration:none;color:var(--text)}
+main{max-width:900px;margin:0 auto;padding:32px 48px;background:white;border:1px solid var(--line);border-radius:12px}
+h1,h2,h3{line-height:1.28;scroll-margin-top:16px}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 1.2rem}
+h2{font-size:1.48rem;border-top:1px solid var(--line);padding-top:1.25rem;margin:2.1rem 0 1rem}
+h3{font-size:1.14rem;margin:1.5rem 0 .7rem}
+p,li{max-width:78ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+img{display:block;max-width:100%;height:auto;margin:1.2rem auto .3rem;border:1px solid var(--line);border-radius:5px}
+p>em{color:var(--muted);font-size:.92em}
+li{margin:.5rem 0}
+footer{font-size:14px}
+@media(max-width:600px){main{padding:22px 18px;border-radius:0}header,footer{padding:12px 18px}}
+@media print{body{background:white;font-size:11pt}main{border:0;padding:0;max-width:none}header,footer{display:none}img{max-height:300px;object-fit:contain;break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Languages">
+<a href="{{ '/' | relative_url }}">Home</a>
+<a href="{{ '/en.html' | relative_url }}" lang="en" hreflang="en"{% if page.url == '/en.html' %} aria-current="page"{% endif %}>English</a>
+<a href="{{ '/pl.html' | relative_url }}" lang="pl" hreflang="pl"{% if page.url == '/pl.html' %} aria-current="page"{% endif %}>Polski</a>
+<a href="{{ '/it.html' | relative_url }}" lang="it" hreflang="it"{% if page.url == '/it.html' %} aria-current="page"{% endif %}>Italiano</a>
+</nav></header>
+<main>{{ content }}</main>
+<footer><a href="https://github.com/BaDylu/hp-envy-6500e-wifi-firmware-fix">Source repository / GitHub</a> · 2 Dec 2026</footer>
+</body></html>

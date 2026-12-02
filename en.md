@@ -1,3 +1,11 @@
+---
+layout: default
+lang: en
+article: true
+title: "HP ENVY 6520e / 6500e Wi-Fi fix: USB firmware update and Windows 11 driver"
+description: "My HP ENVY 6520e detected zero Wi-Fi networks. I restored printing and scanning by assigning HP Smart Universal Printing (USB Group 3) and updating firmware over USB."
+permalink: /en.html
+---
 # HP ENVY 6520e / 6500e Wi-Fi fix: USB firmware update and Windows 11 driver
 
 [English](en.md) · [Polski](pl.md) · [Italiano](it.md)
@@ -13,11 +21,11 @@ In short: USB cable → HP driver → firmware update → Wi-Fi → manually add
 
 I printed a Wi-Fi test report. The printer detected 0 networks, even though its Wi-Fi self-test passed. Unplugging it for about a minute restored the connection only briefly. Resetting the settings and using the HP app did not help.
 
-![Figure 1: HP ENVY 6500e troubleshooting](images/figure-01.png)
+![HP app setup error on my phone.](images/figure-01.png)
 
 *1. HP app setup error on my phone.*
 
-![Figure 2: HP ENVY 6500e troubleshooting](images/figure-02.png)
+![Pre-fix report: 0 Wi-Fi networks detected.](images/figure-02.png)
 
 *2. Pre-fix report: 0 Wi-Fi networks detected.*
 
@@ -25,7 +33,7 @@ At that point I could not tell whether the cause was hardware, firmware or route
 
 STEP 2 / 6
 
-## I connected USB and downloaded the files
+## 2. I connected USB and downloaded the files
 
 I needed a Windows 11 (x64) PC, a standard USB A–B printer cable and access to HP’s official website. No USB cable was included in my box.
 
@@ -35,7 +43,7 @@ I needed a Windows 11 (x64) PC, a standard USB A–B printer cable and access to
 
 [Official HP ENVY 6500e driver download page](https://support.hp.com/us-en/drivers/hp-envy-6500e-all-in-one-printer-series/2101795617)
 
-![Figure 3: HP ENVY 6500e troubleshooting](images/figure-03.png)
+![HP downloads: offline package and firmware (2 Dec 2026).](images/figure-03.png)
 
 *3. HP downloads: offline package and firmware (2 Dec 2026).*
 
@@ -51,7 +59,7 @@ Installing the HP package alone was not enough. Windows still used Microsoft IPP
 
 STEP 3 / 6  •  CRITICAL STEP
 
-## I manually changed the driver
+## 3. I manually changed the driver
 
 I did not need to remove the printer or use PowerShell. I changed the driver directly in Printer properties.
 
@@ -59,13 +67,13 @@ I did not need to remove the printer or use PowerShell. I changed the driver dir
 
 2.  On the Advanced tab, I opened the Driver list and selected HP Smart Universal Printing (USB Group 3). I clicked Apply and OK.
 
-![Figure 4: HP ENVY 6500e troubleshooting](images/figure-04.png)
+![Driver list: I selected HP’s USB driver, not the driver for my old ENVY 6000.](images/figure-04.png)
 
 *4. Driver list: I selected HP’s USB driver, not the driver for my old ENVY 6000.*
 
 3.  I printed a test page. It confirmed the HP driver name, version 4.1.1.2878 and operation on USB001.
 
-![Figure 5: HP ENVY 6500e troubleshooting](images/figure-05.png)
+![Part of the test page after manually changing the driver.](images/figure-05.png)
 
 *5. Part of the test page after manually changing the driver.*
 
@@ -73,11 +81,11 @@ If the correct driver is missing, I first install the HP package for my model. I
 
 STEP 4 / 6
 
-## I updated the firmware over USB
+## 4. I updated the firmware over USB
 
 1.  I closed the HP app and ran the downloaded updater as administrator. After the driver change, it finally detected my printer on USB001.
 
-![Figure 6: HP ENVY 6500e troubleshooting](images/figure-06.png)
+![The updater recognised the correct model and read the old firmware version.](images/figure-06.png)
 
 *6. The updater recognised the correct model and read the old firmware version.*
 
@@ -85,7 +93,7 @@ STEP 4 / 6
 
 3.  I clicked Update. I kept power and USB connected, left the updater open and prevented the PC from going to sleep.
 
-![Figure 7: HP ENVY 6500e troubleshooting](images/figure-07.png)
+![HP message confirming that the firmware update succeeded.](images/figure-07.png)
 
 *7. HP message confirming that the firmware update succeeded.*
 
@@ -95,11 +103,11 @@ Before: 6.22.4.100-202512022241. After: 6.22.5.30-202608211129. I use the curren
 
 STEP 5 / 6
 
-## I checked Wi-Fi after the update
+## 5. I checked Wi-Fi after the update
 
 After restarting, the printer reconnected to its saved 5 GHz-2 network. I did not change any ASUS settings or switch the printer to 2.4 GHz.
 
-![Figure 8: HP ENVY 6500e troubleshooting](images/figure-08.png)
+![Post-update report: new firmware, connection and 35 detected networks.](images/figure-08.png)
 
 *8. Post-update report: new firmware, connection and 35 detected networks.*
 
@@ -113,7 +121,7 @@ After restarting, the printer reconnected to its saved 5 GHz-2 network. I did no
 
 - I added the printer in the HP app on my Samsung phone and printed a report.
 
-![Figure 9: HP ENVY 6500e troubleshooting](images/figure-09.png)
+![HP app after the fix: “Diagnosis complete. No problems found.”](images/figure-09.png)
 
 *9. HP app after the fix: “Diagnosis complete. No problems found.”*
 
@@ -121,7 +129,7 @@ Note: the report still recorded a failed automatic firmware update check. This d
 
 STEP 6 / 6  •  IMPORTANT FOR EVERY PC
 
-## I added the printer on other devices
+## 6. I added the printer on other devices
 
 There was another surprise. Even after the printer was online, the HP app on my other PCs reported missing drivers. I had to add them manually. A working printer on one PC does not install drivers on the others.
 
@@ -137,7 +145,7 @@ There was another surprise. Even after the printer was online, the HP app on my 
 
 5.  I print a test page and check scanning in the HP app. I can remove the old USB printer entry once I confirm that network printing works.
 
-![Figure 10: HP ENVY 6500e troubleshooting](images/figure-10.png)
+![Windows 11: where to add a device. Screenshot from the repair PC, not an additional PC.](images/figure-10.png)
 
 *10. Windows 11: where to add a device. Screenshot from the repair PC, not an additional PC.*
 

@@ -1,3 +1,11 @@
+---
+layout: default
+lang: pl
+article: true
+title: "HP ENVY 6520e / 6500e – naprawa Wi-Fi, aktualizacja firmware przez USB i sterownik Windows 11"
+description: "Moja HP ENVY 6520e nie wykrywała Wi-Fi. Drukowanie i skanowanie przywróciłem zmianą sterownika HP Smart Universal Printing (USB Group 3) i aktualizacją firmware przez USB."
+permalink: /pl.html
+---
 # HP ENVY 6520e / 6500e – naprawa Wi-Fi, aktualizacja firmware przez USB i sterownik Windows 11
 
 [English](en.md) · [Polski](pl.md) · [Italiano](it.md)
@@ -13,11 +21,11 @@ W skrócie: kabel USB → sterownik HP → aktualizacja firmware → Wi-Fi → r
 
 Wydrukowałem raport testu Wi-Fi. Drukarka wykrywała 0 sieci, chociaż jej autotest Wi-Fi wskazywał powodzenie. Odłączenie zasilania na około minutę przywróciło połączenie tylko na chwilę. Reset ustawień i aplikacja HP nie pomogły.
 
-![Figure 1: HP ENVY 6500e troubleshooting](images/figure-01.png)
+![Błąd konfiguracji w aplikacji HP na telefonie.](images/figure-01.png)
 
 *1. Błąd konfiguracji w aplikacji HP na telefonie.*
 
-![Figure 2: HP ENVY 6500e troubleshooting](images/figure-02.png)
+![Raport przed naprawą: 0 wykrytych sieci Wi-Fi.](images/figure-02.png)
 
 *2. Raport przed naprawą: 0 wykrytych sieci Wi-Fi.*
 
@@ -25,7 +33,7 @@ Nie przesądzałem jeszcze, czy przyczyną był sprzęt, firmware czy współpra
 
 KROK 2 / 6
 
-## Podłączyłem USB i pobrałem pliki
+## 2. Podłączyłem USB i pobrałem pliki
 
 Potrzebowałem komputera z Windows 11 (x64), standardowego kabla USB A–B i dostępu do oficjalnej strony HP. W moim zestawie nie było kabla USB.
 
@@ -35,7 +43,7 @@ Potrzebowałem komputera z Windows 11 (x64), standardowego kabla USB A–B i dos
 
 [Oficjalna strona sterowników HP ENVY 6500e](https://support.hp.com/pl-pl/drivers/hp-envy-6500e-all-in-one-printer-series/2101795617)
 
-![Figure 3: HP ENVY 6500e troubleshooting](images/figure-03.png)
+![Katalog HP: pakiet offline oraz firmware (stan 2.12.2026).](images/figure-03.png)
 
 *3. Katalog HP: pakiet offline oraz firmware (stan 2.12.2026).*
 
@@ -51,7 +59,7 @@ Sama instalacja pakietu HP nie wystarczyła. Windows nadal używał Microsoft IP
 
 KROK 3 / 6  •  KLUCZOWY
 
-## Ręcznie zmieniłem sterownik
+## 3. Ręcznie zmieniłem sterownik
 
 Nie musiałem usuwać drukarki ani używać PowerShella. Zmieniłem sterownik bezpośrednio we właściwościach drukarki.
 
@@ -59,13 +67,13 @@ Nie musiałem usuwać drukarki ani używać PowerShella. Zmieniłem sterownik be
 
 2.  W zakładce Zaawansowane rozwinąłem pole Sterownik i wybrałem HP Smart Universal Printing (USB Group 3). Kliknąłem Zastosuj i OK.
 
-![Figure 4: HP ENVY 6500e troubleshooting](images/figure-04.png)
+![Lista sterowników: wybrałem wariant HP dla USB, nie sterownik starej ENVY 6000.](images/figure-04.png)
 
 *4. Lista sterowników: wybrałem wariant HP dla USB, nie sterownik starej ENVY 6000.*
 
 3.  Wydrukowałem stronę testową. Potwierdziła nazwę sterownika HP, wersję 4.1.1.2878 oraz działanie na USB001.
 
-![Figure 5: HP ENVY 6500e troubleshooting](images/figure-05.png)
+![Fragment wydruku testowego po ręcznej zmianie sterownika.](images/figure-05.png)
 
 *5. Fragment wydruku testowego po ręcznej zmianie sterownika.*
 
@@ -73,11 +81,11 @@ Jeżeli właściwego sterownika nie ma na liście, najpierw instaluję pakiet HP
 
 KROK 4 / 6
 
-## Zaktualizowałem firmware przez USB
+## 4. Zaktualizowałem firmware przez USB
 
 1.  Zamknąłem aplikację HP i uruchomiłem pobrany aktualizator jako administrator. Po zmianie sterownika program wreszcie wykrył moją drukarkę na porcie USB001.
 
-![Figure 6: HP ENVY 6500e troubleshooting](images/figure-06.png)
+![Aktualizator rozpoznał właściwy model i odczytał starą wersję firmware.](images/figure-06.png)
 
 *6. Aktualizator rozpoznał właściwy model i odczytał starą wersję firmware.*
 
@@ -85,7 +93,7 @@ KROK 4 / 6
 
 3.  Kliknąłem Uaktualnij. Nie odłączałem zasilania ani USB; nie zamykałem programu i nie pozwoliłem komputerowi zasnąć.
 
-![Figure 7: HP ENVY 6500e troubleshooting](images/figure-07.png)
+![Komunikat HP potwierdzający pomyślną aktualizację.](images/figure-07.png)
 
 *7. Komunikat HP potwierdzający pomyślną aktualizację.*
 
@@ -95,11 +103,11 @@ Przed: 6.22.4.100-202512022241. Po: 6.22.5.30-202608211129. Wybieram aktualny pa
 
 KROK 5 / 6
 
-## Sprawdziłem Wi-Fi po aktualizacji
+## 5. Sprawdziłem Wi-Fi po aktualizacji
 
 Po restarcie drukarka odzyskała połączenie z zapamiętaną siecią 5 GHz-2. Nie zmieniałem ustawień ASUS-a ani nie przełączałem jej na 2,4 GHz.
 
-![Figure 8: HP ENVY 6500e troubleshooting](images/figure-08.png)
+![Raport po aktualizacji: nowy firmware, połączenie i 35 wykrytych sieci.](images/figure-08.png)
 
 *8. Raport po aktualizacji: nowy firmware, połączenie i 35 wykrytych sieci.*
 
@@ -113,7 +121,7 @@ Po restarcie drukarka odzyskała połączenie z zapamiętaną siecią 5 GHz-2. N
 
 - Dodałem drukarkę w aplikacji HP na Samsungu i wydrukowałem raport.
 
-![Figure 9: HP ENVY 6500e troubleshooting](images/figure-09.png)
+![Aplikacja HP po naprawie: „Diagnoza zakończona. Nie znaleziono problemów”.](images/figure-09.png)
 
 *9. Aplikacja HP po naprawie: „Diagnoza zakończona. Nie znaleziono problemów”.*
 
@@ -121,7 +129,7 @@ Uwaga: raport nadal zawierał zapis o nieudanym automatycznym wyszukiwaniu aktua
 
 KROK 6 / 6  •  WAŻNE DLA KAŻDEGO KOMPUTERA
 
-## Dodałem drukarkę w pozostałych urządzeniach
+## 6. Dodałem drukarkę w pozostałych urządzeniach
 
 Tu pojawiła się kolejna niespodzianka. Nawet gdy drukarka była już w sieci, na pozostałych komputerach aplikacja HP zgłaszała brak sterowników. Musiałem je dodawać ręcznie. Samo działanie drukarki na jednym komputerze nie instaluje sterowników na innych.
 
@@ -137,7 +145,7 @@ Tu pojawiła się kolejna niespodzianka. Nawet gdy drukarka była już w sieci, 
 
 5.  Wykonuję wydruk testowy, a następnie sprawdzam skanowanie w aplikacji HP. Stary wpis USB mogę usunąć dopiero po potwierdzeniu działania wersji sieciowej.
 
-![Figure 10: HP ENVY 6500e troubleshooting](images/figure-10.png)
+![Windows 11: miejsce dodawania urządzenia. Zrzut z komputera użytego do naprawy, nie z kolejnego PC.](images/figure-10.png)
 
 *10. Windows 11: miejsce dodawania urządzenia. Zrzut z komputera użytego do naprawy, nie z kolejnego PC.*
 

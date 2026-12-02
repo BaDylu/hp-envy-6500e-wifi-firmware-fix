@@ -9,3 +9,7 @@ Real-world case, documented 1–2 December 2026. A printer that detected zero Wi
 - [Italiano — guida completa con schermate](it.md)
 
 Each guide contains ten original anonymised illustrations with captions. For subsequent computers, the guide also explains manual network printer/driver setup if the HP app reports missing drivers.
+
+## Website
+
+[Read the public website in your browser](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/) · [EN](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/en.html) · [PL](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/pl.html) · [IT](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/it.html)

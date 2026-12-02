@@ -1,2 +1,6 @@
-title: HP ENVY 6520e / 6500e Wi-Fi troubleshooting
+title: "HP ENVY 6520e / 6500e Wi-Fi troubleshooting"
+url: "https://badylu.github.io"
+baseurl: "/hp-envy-6500e-wifi-firmware-fix"
 markdown: kramdown
+exclude:
+  - README.md
