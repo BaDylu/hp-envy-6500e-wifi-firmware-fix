@@ -1,0 +1,17 @@
+# HP ENVY 6520e / 6500e Wi-Fi troubleshooting
+
+> Independent, first-person Windows 11 troubleshooting case, documented 1–2 December 2026 and updated 3 December 2026. Not official HP guidance.
+
+Symptoms: zero detected Wi-Fi networks, intermittent connection, HP app setup failure, HP firmware updater unable to detect the printer over USB. On this unit, manually assigning HP Smart Universal Printing (USB Group 3), version 4.1.1.2878, and updating firmware over USB from 6.22.4.100 to 6.22.5.30 restored wireless printing and scanning. The ASUS router settings were unchanged. A second PC was also successfully configured. This is a documented individual case, not a universal fix; long-term stability remains under observation. Use firmware appropriate to the exact model from HP's official support site.
+
+## Full illustrated guides
+
+- [English](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/en.html): Complete six-step procedure and screenshots.
+- [Polski](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/pl.html): Pełna instrukcja i zrzuty ekranu.
+- [Italiano](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/it.html): Guida completa e schermate.
+
+## Sources
+
+- [Source repository](https://github.com/BaDylu/hp-envy-6500e-wifi-firmware-fix): Markdown source and ten anonymised images.
+- [HP official driver downloads](https://support.hp.com/us-en/drivers/hp-envy-6500e-all-in-one-printer-series/2101795617): Official software and firmware.
+- [Sitemap](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/sitemap.xml): All public guide URLs.

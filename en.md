@@ -2,15 +2,14 @@
 layout: default
 lang: en
 article: true
+last_modified_at: 2026-12-03
 title: "HP ENVY 6520e / 6500e Wi-Fi fix: USB firmware update and Windows 11 driver"
 description: "My HP ENVY 6520e detected zero Wi-Fi networks. I restored printing and scanning by assigning HP Smart Universal Printing (USB Group 3) and updating firmware over USB."
 permalink: /en.html
 ---
 # HP ENVY 6520e / 6500e Wi-Fi fix: USB firmware update and Windows 11 driver
 
-[English](en.md) · [Polski](pl.md) · [Italiano](it.md)
-
-
+[English](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/en.html) · [Polski](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/pl.html) · [Italiano](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/it.html)
 PRACTICAL GUIDE  •  WINDOWS 11  •  6 STEPS
 
 My printer could not detect any networks, kept losing its connection, and the HP app could not complete setup. After two days of troubleshooting, I got wireless printing and scanning working without changing my ASUS router settings.
@@ -148,6 +147,8 @@ There was another surprise. Even after the printer was online, the HP app on my 
 ![Windows 11: where to add a device. Screenshot from the repair PC, not an additional PC.](images/figure-10.png)
 
 *10. Windows 11: where to add a device. Screenshot from the repair PC, not an additional PC.*
+
+**Follow-up (2 December 2026, 21:39):** I installed the printer on a second PC and confirmed that it worked. This adds another successful installation to my tests; long-term connection stability is still under observation.
 
 ### My conclusion
 

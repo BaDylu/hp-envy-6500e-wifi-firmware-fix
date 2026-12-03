@@ -2,15 +2,14 @@
 layout: default
 lang: pl
 article: true
+last_modified_at: 2026-12-03
 title: "HP ENVY 6520e / 6500e – naprawa Wi-Fi, aktualizacja firmware przez USB i sterownik Windows 11"
 description: "Moja HP ENVY 6520e nie wykrywała Wi-Fi. Drukowanie i skanowanie przywróciłem zmianą sterownika HP Smart Universal Printing (USB Group 3) i aktualizacją firmware przez USB."
 permalink: /pl.html
 ---
 # HP ENVY 6520e / 6500e – naprawa Wi-Fi, aktualizacja firmware przez USB i sterownik Windows 11
 
-[English](en.md) · [Polski](pl.md) · [Italiano](it.md)
-
-
+[English](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/en.html) · [Polski](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/pl.html) · [Italiano](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/it.html)
 PRAKTYCZNA INSTRUKCJA  •  WINDOWS 11  •  6 KROKÓW
 
 Moja drukarka nie widziała żadnych sieci, gubiła połączenie, a aplikacja HP nie potrafiła jej skonfigurować. Po dwóch dniach prób udało mi się uruchomić drukowanie i skanowanie bez zmiany ustawień routera ASUS.
@@ -148,6 +147,8 @@ Tu pojawiła się kolejna niespodzianka. Nawet gdy drukarka była już w sieci, 
 ![Windows 11: miejsce dodawania urządzenia. Zrzut z komputera użytego do naprawy, nie z kolejnego PC.](images/figure-10.png)
 
 *10. Windows 11: miejsce dodawania urządzenia. Zrzut z komputera użytego do naprawy, nie z kolejnego PC.*
+
+**Aktualizacja (2.12.2026, 21:39):** Zainstalowałem drukarkę na drugim komputerze i potwierdzam, że działa. To kolejny udany test instalacji; długoterminową stabilność połączenia nadal obserwuję.
 
 ### Mój wniosek
 

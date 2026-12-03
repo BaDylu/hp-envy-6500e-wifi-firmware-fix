@@ -2,15 +2,14 @@
 layout: default
 lang: it
 article: true
+last_modified_at: 2026-12-03
 title: "HP ENVY 6520e / 6500e: problemi Wi-Fi risolti con firmware USB e driver Windows 11"
 description: "La mia HP ENVY 6520e non rilevava reti Wi-Fi. Ho ripristinato stampa e scansione con il driver HP Smart Universal Printing (USB Group 3) e aggiornamento firmware via USB."
 permalink: /it.html
 ---
 # HP ENVY 6520e / 6500e: problemi Wi-Fi risolti con firmware USB e driver Windows 11
 
-[English](en.md) · [Polski](pl.md) · [Italiano](it.md)
-
-
+[English](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/en.html) · [Polski](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/pl.html) · [Italiano](https://badylu.github.io/hp-envy-6500e-wifi-firmware-fix/it.html)
 GUIDA PRATICA  •  WINDOWS 11  •  6 PASSAGGI
 
 La mia stampante non rilevava alcuna rete, perdeva la connessione e l’app HP non riusciva a configurarla. Dopo due giorni di tentativi, sono riuscito a stampare e scansionare via Wi-Fi senza modificare le impostazioni del router ASUS.
@@ -148,6 +147,8 @@ Un’altra sorpresa: anche con la stampante già in rete, sugli altri PC l’app
 ![Windows 11: dove aggiungere un dispositivo. Schermata del PC usato per la riparazione, non di un altro PC.](images/figure-10.png)
 
 *10. Windows 11: dove aggiungere un dispositivo. Schermata del PC usato per la riparazione, non di un altro PC.*
+
+**Aggiornamento (2 dicembre 2026, ore 21:39):** Ho installato la stampante su un secondo PC e ho verificato che funziona. È un ulteriore test di installazione riuscito; la stabilità della connessione a lungo termine resta da verificare.
 
 ### La mia conclusione
 
